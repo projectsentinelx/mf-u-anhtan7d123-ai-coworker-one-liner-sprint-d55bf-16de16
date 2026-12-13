@@ -3,7 +3,7 @@ import os
 import sys
 
 def main():
-    line = "My AI coworker hallucinates entire libraries, then acts surprised when pip install fails."
+    line = "My AI coworker imports a package that exists only in its weights, then opens a PR to fix the import."
     out_dir = "/output"
     if not os.path.exists(out_dir):
         try:
